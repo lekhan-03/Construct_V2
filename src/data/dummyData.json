@@ -1,0 +1,293 @@
+{
+  "properties": [
+    {
+      "id": "v2-001",
+      "name": "The Grand Horizon",
+      "tagline": "Luxury Redefined in the Heart of Gurgaon",
+      "location": "Gurgaon, Sector 65",
+      "city": "Gurgaon",
+      "type": "Residential",
+      "status": "In Progress",
+      "progress": 75,
+      "returns": 12.5,
+      "irr": 18.4,
+      "totalFunding": 50000000,
+      "raisedSoFar": 37500000,
+      "minInvestment": 500000,
+      "ticketSize": 500000,
+      "expectedCompletion": "Dec 2026",
+      "images": [
+        "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1507149833265-60c372daea22?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "description": "A luxury residential complex featuring sustainable architecture and premium amenities. The Grand Horizon sets a new benchmark for integrated living — combining world-class design with a RERA-compliant investment structure that delivers market-beating returns.",
+      "spvStructure": {
+        "entity": "Grand Horizon SPV Pvt. Ltd.",
+        "type": "Private Limited Company",
+        "regNo": "U70200HR2024PTC000123",
+        "trustee": "Axis Trustee Services Ltd."
+      },
+      "specs": {
+        "area": "5.5 Acres",
+        "units": "240 Apartments",
+        "timeline": "36 Months",
+        "rera": "GGN/RNR/01/2024/001234"
+      },
+      "documents": [
+        {
+          "name": "Investment Agreement",
+          "signed": "2026-04-01"
+        },
+        {
+          "name": "SPV Disclosure",
+          "signed": "2026-04-01"
+        },
+        {
+          "name": "RERA Certificate",
+          "signed": "2026-04-02"
+        }
+      ]
+    },
+    {
+      "id": "v2-002",
+      "name": "V2 Tech Hub",
+      "tagline": "The Office of Tomorrow, Available Today",
+      "location": "Bangalore, Whitefield",
+      "city": "Bangalore",
+      "type": "Commercial",
+      "status": "Upcoming",
+      "progress": 0,
+      "returns": 14.2,
+      "irr": 21.6,
+      "totalFunding": 120000000,
+      "raisedSoFar": 18000000,
+      "minInvestment": 1000000,
+      "ticketSize": 1000000,
+      "expectedCompletion": "Aug 2027",
+      "images": [
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "description": "Next-generation office space designed for high-growth tech companies. V2 Tech Hub is a Grade-A commercial development in Whitefield with direct metro connectivity, AI-enabled building management, and co-working zones.",
+      "spvStructure": {
+        "entity": "V2 Tech Hub SPV Pvt. Ltd.",
+        "type": "Private Limited Company",
+        "regNo": "U70200KA2025PTC000456",
+        "trustee": "IDBI Trusteeship Services Ltd."
+      },
+      "specs": {
+        "area": "3.2 Acres",
+        "units": "45 Office Suites",
+        "timeline": "24 Months",
+        "rera": "BLR/CML/02/2025/005678"
+      },
+      "documents": []
+    },
+    {
+      "id": "v2-003",
+      "name": "Heritage Towers",
+      "tagline": "Sea Views. Heritage Soul. Modern Returns.",
+      "location": "Mumbai, Worli",
+      "city": "Mumbai",
+      "type": "Residential",
+      "status": "In Progress",
+      "progress": 40,
+      "returns": 11.8,
+      "irr": 16.9,
+      "totalFunding": 80000000,
+      "raisedSoFar": 48000000,
+      "minInvestment": 750000,
+      "ticketSize": 750000,
+      "expectedCompletion": "Mar 2027",
+      "images": [
+        "https://images.unsplash.com/photo-1470723710355-95304d8aece4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "description": "Iconic twin towers with sea-view apartments and heritage-inspired design. Every apartment in Heritage Towers has been designed by internationally acclaimed architects with premium imported materials and smart-home integration.",
+      "spvStructure": {
+        "entity": "Heritage Towers SPV Pvt. Ltd.",
+        "type": "Private Limited Company",
+        "regNo": "U70200MH2023PTC000789",
+        "trustee": "SBICAP Trustee Company Ltd."
+      },
+      "specs": {
+        "area": "1.8 Acres",
+        "units": "110 Apartments",
+        "timeline": "48 Months",
+        "rera": "MUM/RES/03/2023/008901"
+      },
+      "documents": [
+        {
+          "name": "Investment Agreement",
+          "signed": "2026-03-15"
+        },
+        {
+          "name": "SPV Disclosure",
+          "signed": "2026-03-15"
+        }
+      ]
+    },
+    {
+      "id": "v2-004",
+      "name": "Skyline Residences",
+      "tagline": "Hyderabad's new Skyline — Invest Before It Rises",
+      "location": "Hyderabad, Kokapet",
+      "city": "Hyderabad",
+      "type": "Residential",
+      "status": "Upcoming",
+      "progress": 0,
+      "returns": 13.1,
+      "irr": 19.8,
+      "totalFunding": 60000000,
+      "raisedSoFar": 6000000,
+      "minInvestment": 500000,
+      "ticketSize": 500000,
+      "expectedCompletion": "Jun 2028",
+      "images": [
+        "https://images.unsplash.com/photo-1503387762-592dea58ef23?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "description": "Ultra-premium high-rise in Hyderabad's fastest-growing financial district. Strategic location next to the upcoming HITEC City Phase 2 metro station.",
+      "spvStructure": {
+        "entity": "Skyline Residences SPV Pvt. Ltd.",
+        "type": "Private Limited Company",
+        "regNo": "U70200TS2026PTC001024",
+        "trustee": "Beacon Trusteeship Ltd."
+      },
+      "specs": {
+        "area": "2.4 Acres",
+        "units": "180 Apartments",
+        "timeline": "30 Months",
+        "rera": "HYD/RES/04/2026/012345"
+      },
+      "documents": []
+    }
+  ],
+  "investmentPlans": [
+    {
+      "id": "plan-q",
+      "name": "Quarterly Plan",
+      "returns": 8,
+      "irr": 9.2,
+      "duration": "3 Months",
+      "minAmount": 50000,
+      "description": "Best for short-term liquid investments.",
+      "accent": "#FF5C1A"
+    },
+    {
+      "id": "plan-s",
+      "name": "6-Month Plan",
+      "returns": 10,
+      "irr": 12.1,
+      "duration": "6 Months",
+      "minAmount": 100000,
+      "description": "Balanced growth with semi-annual returns.",
+      "accent": "#FF5C1A"
+    },
+    {
+      "id": "plan-y",
+      "name": "Yearly Plan",
+      "returns": 12,
+      "irr": 15.8,
+      "duration": "12 Months",
+      "minAmount": 250000,
+      "description": "Maximum returns for committed long-term wealth.",
+      "accent": "#FF5C1A"
+    }
+  ],
+  "portfolio": {
+    "summary": {
+      "totalValue": 245000,
+      "investedAmount": 212000,
+      "returns": 33000,
+      "returnsPercentage": 15.56,
+      "dailyChange": 1250,
+      "dailyPercentage": 0.51
+    },
+    "holdings": [
+      {
+        "id": "inv-001",
+        "projectId": "v2-001",
+        "projectName": "The Grand Horizon",
+        "planType": "Yearly",
+        "investedAmount": 150000,
+        "currentValue": 172500,
+        "returns": 22500,
+        "duration": "6 Months",
+        "status": "Active",
+        "nextReturn": "2026-10-15"
+      },
+      {
+        "id": "inv-002",
+        "projectId": "v2-003",
+        "projectName": "Heritage Towers",
+        "planType": "6-Month",
+        "investedAmount": 62000,
+        "currentValue": 72500,
+        "returns": 10500,
+        "duration": "4 Months",
+        "status": "Active",
+        "nextReturn": "2026-08-20"
+      }
+    ],
+    "documents": [
+      {
+        "id": "doc-001",
+        "projectId": "v2-001",
+        "projectName": "The Grand Horizon",
+        "docName": "Investment Agreement",
+        "signedDate": "2026-04-01",
+        "size": "2.4 MB",
+        "type": "PDF"
+      },
+      {
+        "id": "doc-002",
+        "projectId": "v2-001",
+        "projectName": "The Grand Horizon",
+        "docName": "SPV Disclosure Document",
+        "signedDate": "2026-04-01",
+        "size": "1.1 MB",
+        "type": "PDF"
+      },
+      {
+        "id": "doc-003",
+        "projectId": "v2-003",
+        "projectName": "Heritage Towers",
+        "docName": "Investment Agreement",
+        "signedDate": "2026-03-15",
+        "size": "2.2 MB",
+        "type": "PDF"
+      }
+    ],
+    "history": [
+      {
+        "id": "tx-101",
+        "date": "2026-04-01",
+        "type": "Investment",
+        "amount": 150000,
+        "status": "Completed",
+        "project": "The Grand Horizon"
+      },
+      {
+        "id": "tx-102",
+        "date": "2026-04-02",
+        "type": "Return Credited",
+        "amount": 3750,
+        "status": "Completed",
+        "project": "The Grand Horizon"
+      },
+      {
+        "id": "tx-103",
+        "date": "2026-03-15",
+        "type": "Withdrawal",
+        "amount": 25000,
+        "status": "Completed",
+        "project": "N/A"
+      }
+    ]
+  }
+}
